@@ -16,7 +16,7 @@ name = "charfreq"
 path = "src/main.rs"
 
 [dependencies]
-mimalloc = { default-features = false, version = "0.1.46" }
+mimalloc = { default-features = false, version = "3.7.3" }
 pound    = "0.1.6"
 rayon    = "1.10.0"
 
